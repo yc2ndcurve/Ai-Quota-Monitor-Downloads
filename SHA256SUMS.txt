@@ -1,0 +1,6 @@
+011917155198285a4a6794382d32705a428b24a62a4b971c8dce1cac271cb548  Ai-Quota-Monitor-1.0.0-mac-x64.zip
+0738b54c2254e15e7cf8537d4b34905659521f0a9dbb13819d6948b266410d51  Ai-Quota-Monitor-1.0.0-mac-arm64.zip
+1a7ddca59f0dddd53f7b07da355e5e65d013ccc20517852785dcbbab4184ba70  Ai-Quota-Monitor-1.0.0-mac-arm64.dmg
+52a722c53fee96c63b8202cc98f69bff7dfbeb96626e57f87ef66320ff6695fb  Ai-Quota-Monitor-1.0.0-win-x64-setup.exe
+65afea8af67c885e49183809d92515389bc81202904caaf2f8ebd04a44b5ba5e  Ai-Quota-Monitor-1.0.0-mac-x64.dmg
+9780ec78a65a6dc0f16e2d199890a572b4cab105ab695548d5fcd7ab8d999516  Ai-Quota-Monitor-1.0.0-win-x64-portable.exe
